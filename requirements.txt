@@ -15,3 +15,5 @@ streamlit-folium
 folium
 pandas
 requests
+
+scipy
